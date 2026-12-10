@@ -1,12 +1,12 @@
 {
   "channel": "stable",
-  "version": "0.7.9",
-  "url": "https://github.com/TUTUPRVZ/flow-montage-releases/releases/download/v0.7.9/FlowMontageSetup-0.7.9.exe",
-  "sha256": "9f75cff8a97b4b0500342775accb1467b1410f8e0512d47c4905312803b25aca",
+  "version": "0.7.10",
+  "url": "https://github.com/TUTUPRVZ/flow-montage-releases/releases/download/v0.7.10/FlowMontageSetup-0.7.10.exe",
+  "sha256": "ec27204be91438f0f9d105a35b7564f4e6af0d0d7a93bae6a7174c8bdfc66ff9",
   "product_id": "flow-montage",
-  "notes_url": "https://github.com/TUTUPRVZ/flow-montage-releases/releases/tag/v0.7.9",
+  "notes_url": "https://github.com/TUTUPRVZ/flow-montage-releases/releases/tag/v0.7.10",
   "notes": "",
   "mandatory": false,
-  "published_at": "2026-12-08",
+  "published_at": "2026-12-10",
   "release_channel": "stable"
 }
